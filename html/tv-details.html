@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TV Show Details - StreamBox</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <button class="sidebar-toggle" id="sidebarToggle">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <div class="sidebar">
+    <h2>StreamBox</h2>
+    <a href="index.html">Home</a>
+    <a href="tv.html">TV Shows</a>
+    <a href="genres.html">Genres</a>
+    <a href="watchlist.html">Watchlist</a>
+    <a href="telugu.html">Telugu Movies</a>
+    <a href="hindi.html">Hindi Movies</a>
+    <a href="cartoons.html">Cartoon</a>
+    <a href="sports.html">Sports</a>
+    <a href="anime.html">Anime</a>
+  </div>
+
+  <div class="main">
+    <a href="javascript:history.back()" class="back-button">
+      <i class="fas fa-arrow-left"></i> Back
+    </a>
+    
+    <div id="tv-detail-container">
+      <div class="loading-container">
+        <div class="spinner"></div>
+        <p>Loading TV show details...</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/tv-details.js"></script>
+</body>
+</html>

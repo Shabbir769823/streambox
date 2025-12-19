@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Genres - StreamBox</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <button class="sidebar-toggle" id="sidebarToggle">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <div class="sidebar">
+    <h2>StreamBox</h2>
+    <a href="index.html">Home</a>
+    <a href="tv.html">TV Shows</a>
+    <a href="genres.html" class="active">Genres</a>
+    <a href="watchlist.html">Watchlist</a>
+    <a href="telugu.html">Telugu Movies</a>
+    <a href="hindi.html">Hindi Movies</a>
+    <a href="cartoons.html">Cartoon</a>
+    <a href="sports.html">Sports</a>
+    <a href="anime.html">Anime</a>
+  </div>
+
+  <div class="main">
+    <h1 class="fade">Genres</h1>
+
+    <div class="genre-buttons">
+      <button onclick="loadGenre(28)">Action</button>
+      <button onclick="loadGenre(35)">Comedy</button>
+      <button onclick="loadGenre(10749)">Romance</button>
+      <button onclick="loadGenre(53)">Thriller</button>
+      <button onclick="loadGenre(27)">Horror</button>
+      <button onclick="loadGenre(878)">Sci-Fi</button>
+      <button onclick="loadGenre(12)">Adventure</button>
+      <button onclick="loadGenre(16)">Animation</button>
+    </div>
+
+    <div id="genre-list" class="grid"></div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/sidebar.js"></script>
+  <script src="js/genres.js"></script>
+</body>
+</html>
